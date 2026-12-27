@@ -9,7 +9,7 @@
 </head>
 <body>
 <div class="container my-5">
-    <h2>규원이 케톤식 계산기</h2>
+    <h3>규원이 케톤식 계산기</h3>
     <br>
     <div class="table-responsive">
         <table class="table text-nowrap sticky-col">
@@ -99,7 +99,7 @@
             </tbody>
         </table>
     </div>
-    <br>
+    <br><br>
     <div class="col-lg-8 px-0">
         <div class="container">
             <div class="row">
@@ -135,7 +135,7 @@
     </div>
     <br>
     <div class="col-lg-8 px-0">
-        <table class="table">
+        <table class="table align-middle">
             <tr>
                 <td colspan="2">구분</td>
                 <td>총량</td>
@@ -143,7 +143,7 @@
             <tr>
                 <td>아침</td>
                 <td><input type="text" inputmode="numeric" id="breakfast" name="breakfast" class="input_box" value="130"></td>
-                <td rowspan="6"><input type="text" inputmode="numeric" id="total" name="total" class="input_box" value="580"></td>
+                <td rowspan="6" id="total">580</td>
             </tr>
             <tr>
                 <td>아침간식</td>
@@ -151,7 +151,7 @@
             </tr>
             <tr>
                 <td>점심</td>
-                <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="1000"></td>
+                <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="100"></td>
             </tr>
             <tr>
                 <td>오후간식</td>
@@ -214,12 +214,12 @@
     function calculate_total() {
         const ids = ["breakfast", "snack1", "lunch", "snack2", "dinner", "snack3"];
         const sum = ids.reduce((acc, id) => acc + (Number(document.getElementById(id).value) || 0), 0);
-        document.getElementById("total").value = sum;
+        document.getElementById("total").textContent = sum;
     }
 
     function round(num, digits) {
         const factor = Math.pow(10, digits);
-        return Math.round(num * factor) / factor;
+        return (Math.round(num * factor) / factor).toFixed(digits);
     }
 
     function formatMinutes(totalMinutes) {

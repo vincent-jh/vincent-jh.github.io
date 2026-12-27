@@ -136,33 +136,40 @@
     <br>
     <div class="col-lg-8 px-0">
         <table class="table align-middle">
+            <colgroup>
+                <col width="5%">
+                <col width="5%">
+                <col width="*">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th colspan="2">구분</th>
+                    <th>총량</th>
+                </tr>
+            </thead>
             <tr>
-                <td colspan="2">구분</td>
-                <td>총량</td>
-            </tr>
-            <tr>
-                <td>아침</td>
+                <th>아침</th>
                 <td><input type="text" inputmode="numeric" id="breakfast" name="breakfast" class="input_box" value="130"></td>
                 <td rowspan="6" id="total">580</td>
             </tr>
             <tr>
-                <td>아침간식</td>
+                <th>아침간식</th>
                 <td><input type="text" inputmode="numeric" id="snack1" name="snack1" class="input_box" value="0"></td>
             </tr>
             <tr>
-                <td>점심</td>
+                <th>점심</th>
                 <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="100"></td>
             </tr>
             <tr>
-                <td>오후간식</td>
+                <th>오후간식</th>
                 <td><input type="text" inputmode="numeric" id="snack2" name="snack2" class="input_box" value="90"></td>
             </tr>
             <tr>
-                <td>저녁</td>
+                <th>저녁</th>
                 <td><input type="text" inputmode="numeric" id="dinner" name="dinner" class="input_box" value="150"></td>
             </tr>
             <tr>
-                <td>야식</td>
+                <th>야식</th>
                 <td><input type="text" inputmode="numeric" id="snack3" name="snack3" class="input_box" value="110"></td>
             </tr>
         </table>

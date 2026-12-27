@@ -2,53 +2,98 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
     <title>규원이 케톤식 계산기</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="container my-5">
-    <h1>규원이 케톤식 계산기</h1>
+    <h2>규원이 케톤식 계산기</h2>
     <br>
     <table class="table">
         <thead>
         <tr>
             <th scope="col">용량</th>
+            <th scope="col">30</th>
             <th scope="col">40</th>
+            <th scope="col">50</th>
+            <th scope="col">60</th>
+            <th scope="col">70</th>
             <th scope="col">80</th>
+            <th scope="col">90</th>
             <th scope="col">100</th>
             <th scope="col">110</th>
+            <th scope="col">120</th>
+            <th scope="col">130</th>
+            <th scope="col">140</th>
+            <th scope="col">150</th>
         </tr>
         </thead>
         <tbody>
         <tr>
             <th scope="row">케토니아</th>
-            <td>19.6</td>
-            <td>39.3</td>
-            <td>49.1</td>
-            <td>54.0</td>
+            <td>17.1</td>
+            <td>22.8</td>
+            <td>28.5</td>
+            <td>34.1</td>
+            <td>39.8</td>
+            <td>45.5</td>
+            <td>51.2</td>
+            <td>56.9</td>
+            <td>62.6</td>
+            <td>68.3</td>
+            <td>74.0</td>
+            <td>79.7</td>
+            <td>85.4</td>
         </tr>
         <tr>
             <th scope="row">그린비아</th>
-            <td>17.0</td>
-            <td>34.0</td>
-            <td>42.5</td>
-            <td>46.8</td>
+            <td>9.3</td>
+            <td>12.4</td>
+            <td>15.5</td>
+            <td>18.6</td>
+            <td>21.7</td>
+            <td>24.8</td>
+            <td>27.9</td>
+            <td>31.0</td>
+            <td>34.1</td>
+            <td>37.2</td>
+            <td>40.4</td>
+            <td>43.5</td>
+            <td>46.6</td>
         </tr>
         <tr>
             <th scope="row">프로맥스</th>
             <td>0.6</td>
+            <td>0.8</td>
+            <td>1.0</td>
             <td>1.2</td>
-            <td>1.6</td>
+            <td>1.4</td>
             <td>1.7</td>
+            <td>1.9</td>
+            <td>2.1</td>
+            <td>2.3</td>
+            <td>2.5</td>
+            <td>2.7</td>
+            <td>2.9</td>
+            <td>3.1</td>
         </tr>
         <tr>
             <th scope="row">올리브유</th>
-            <td>2.7</td>
-            <td>5.5</td>
-            <td>6.8</td>
-            <td>7.5</td>
+            <td>3.0</td>
+            <td>4.0</td>
+            <td>5.0</td>
+            <td>6.0</td>
+            <td>7.0</td>
+            <td>8.0</td>
+            <td>9.0</td>
+            <td>10.0</td>
+            <td>11.0</td>
+            <td>12.0</td>
+            <td>13.0</td>
+            <td>14.0</td>
+            <td>15.0</td>
         </tr>
         </tbody>
     </table>
@@ -57,10 +102,10 @@
         <div class="container">
             <div class="row">
                 <div class="col">
-                    용량<input type="text" inputmode="numeric" id="amount" name="amount" class="input_box" value="40"> g
+                    용량<input type="text" inputmode="numeric" id="amount" name="amount" class="input_box" value="100"> g
                 </div>
                 <div class="col">
-                    속도<input type="text" inputmode="numeric" id="speed" name="speed" class="input_box" value="105"> ml/h
+                    속도<input type="text" inputmode="numeric" id="speed" name="speed" class="input_box" value="120"> ml/h
                 </div>
             </div>
         </div>
@@ -77,20 +122,45 @@
             </thead>
             <tbody>
             <tr>
-                <td id="ketonia">19.6</td>
-                <td id="greenbia">17.0</td>
-                <td id="promax">0.6</td>
-                <td id="oliveoil">2.7</td>
-                <td id="time">23분</td>
+                <td id="ketonia">56.9</td>
+                <td id="greenbia">31.0</td>
+                <td id="promax">2.1</td>
+                <td id="oliveoil">10.0</td>
+                <td id="time">50분</td>
             </tr>
             </tbody>
         </table>
-        <!--
-        <a href="https://getbootstrap.com" class="btn btn-primary">Read the Bootstrap docs</a>
-        <a href="https://github.com/twbs/examples" class="btn btn-secondary">View on GitHub</a>
-        -->
     </div>
-    <div style="text-align: right">ver. 20260406</div>
+    <br>
+    <div class="col-lg-8 px-0">
+        <table class="table">
+            <thead>
+            <tr>
+                <th scope="col">아침</th>
+                <th scope="col">아침간식</th>
+                <th scope="col">점심</th>
+                <th scope="col">오후간식</th>
+                <th scope="col">저녁</th>
+                <th scope="col">야식</th>
+            </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>총량</td>
+                    <td colspan="5"><input type="text" inputmode="numeric" id="total" name="total" class="input_box" value="580"></td>
+                </tr>
+            <tr>
+                <td><input type="text" inputmode="numeric" id="breakfast" name="breakfast" class="input_box" value="130"></td>
+                <td><input type="text" inputmode="numeric" id="snack1" name="snack1" class="input_box" value="0"></td>
+                <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="1000"></td>
+                <td><input type="text" inputmode="numeric" id="snack2" name="snack2" class="input_box" value="90"></td>
+                <td><input type="text" inputmode="numeric" id="dinner" name="dinner" class="input_box" value="150"></td>
+                <td><input type="text" inputmode="numeric" id="snack3" name="snack3" class="input_box" value="110"></td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+    <div style="text-align: right">ver. 20261227</div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
@@ -108,16 +178,41 @@
     function calculate() {
         var amount = document.getElementById("amount").value;
         var speed  = document.getElementById("speed").value;
-        document.getElementById("ketonia").textContent  = round(amount *  110 / 224.1, 1);
-        document.getElementById("greenbia").textContent = round(amount * 95.3 / 224.1, 1);
-        document.getElementById("promax").textContent   = round(amount *  3.5 / 224.1, 1);
-        document.getElementById("oliveoil").textContent = round(amount * 15.3 / 224.1, 1);
+        document.getElementById("ketonia").textContent  = round(amount *  220 / 579.9, 1);
+        document.getElementById("greenbia").textContent = round(amount *  180 / 579.9, 1);
+        document.getElementById("promax").textContent   = round(amount *   12 / 579.9, 1);
+        document.getElementById("oliveoil").textContent = round(amount * 57.9 / 579.9, 1);
         if ( speed != 0 ) {
             document.getElementById("time").textContent = formatMinutes(amount / speed * 60, 1);
         } else {
             document.getElementById("time").textContent = "";
         }
+    }
 
+    const input_total     = document.getElementById("total");
+    const input_breakfast = document.getElementById("breakfast");
+    const input_snack1    = document.getElementById("snack1");
+    const input_lunch     = document.getElementById("lunch");
+    const input_snack2    = document.getElementById("snack2");
+    const input_dinner    = document.getElementById("dinner");
+    const input_snack3    = document.getElementById("snack3");
+    
+    input_breakfast.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+    input_snack1.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+    input_lunch.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+    input_snack2.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+    input_dinner.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+    input_snack3.addEventListener("input", debounce((e) => {calculate_total();}, 300));
+
+    function calculate_total() {
+        var total     = document.getElementById("total");
+        var breakfast = document.getElementById("breakfast");
+        var snack1    = document.getElementById("snack1");
+        var lunch     = document.getElementById("lunch");
+        var snack2    = document.getElementById("snack2");
+        var dinner    = document.getElementById("dinner");
+        var snack3    = document.getElementById("snack3");
+        document.getElementById("total").textContent  = breakfast+snack1+lunch+snack2+dinner+snack3;
     }
 
     function round(num, digits) {

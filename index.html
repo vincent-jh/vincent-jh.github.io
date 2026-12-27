@@ -132,49 +132,37 @@
         </table>
     </div>
     <br>
-    <div class="col-lg-8 px-0">
-        <table class="table">
-            <thead>
+    <div class="col-lg-8 px-0 table-responsive">
+        <table class="table text-nowrap sticky-col">
             <tr>
-                <th scope="col">아침</th>
-                <th scope="col">아침간식</th>
-                <th scope="col">점심</th>
-                <th scope="col">오후간식</th>
-                <th scope="col">저녁</th>
-                <th scope="col">야식</th>
+                <td colspan="2">구분</td>
+                <td>총량</td>
             </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td colspan="2">구분</td>
-                    <td>총량</td>
-                </tr>
-                <tr>
-                    <td>아침</td>
-                    <td><input type="text" inputmode="numeric" id="breakfast" name="breakfast" class="input_box" value="130"></td>
-                    <td rowspan="6"><input type="text" inputmode="numeric" id="total" name="total" class="input_box" value="580"></td>
-                </tr>
-                <tr>
-                    <td>아침간식</td>
-                    <td><input type="text" inputmode="numeric" id="snack1" name="snack1" class="input_box" value="0"></td>
-                </tr>
-                <tr>
-                    <td>점심</td>
-                    <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="1000"></td>
-                </tr>
-                <tr>
-                    <td>오후간식</td>
-                    <td><input type="text" inputmode="numeric" id="snack2" name="snack2" class="input_box" value="90"></td>
-                </tr>
-                <tr>
-                    <td>저녁</td>
-                    <td><input type="text" inputmode="numeric" id="dinner" name="dinner" class="input_box" value="150"></td>
-                </tr>
-                <tr>
-                    <td>야식</td>
-                    <td><input type="text" inputmode="numeric" id="snack3" name="snack3" class="input_box" value="110"></td>
-                </tr>
-            </tbody>
+            <tr>
+                <td>아침</td>
+                <td><input type="text" inputmode="numeric" id="breakfast" name="breakfast" class="input_box" value="130"></td>
+                <td rowspan="6"><input type="text" inputmode="numeric" id="total" name="total" class="input_box" value="580"></td>
+            </tr>
+            <tr>
+                <td>아침간식</td>
+                <td><input type="text" inputmode="numeric" id="snack1" name="snack1" class="input_box" value="0"></td>
+            </tr>
+            <tr>
+                <td>점심</td>
+                <td><input type="text" inputmode="numeric" id="lunch" name="lunch" class="input_box" value="1000"></td>
+            </tr>
+            <tr>
+                <td>오후간식</td>
+                <td><input type="text" inputmode="numeric" id="snack2" name="snack2" class="input_box" value="90"></td>
+            </tr>
+            <tr>
+                <td>저녁</td>
+                <td><input type="text" inputmode="numeric" id="dinner" name="dinner" class="input_box" value="150"></td>
+            </tr>
+            <tr>
+                <td>야식</td>
+                <td><input type="text" inputmode="numeric" id="snack3" name="snack3" class="input_box" value="110"></td>
+            </tr>
         </table>
     </div>
     <div style="text-align: right">ver. 20261227</div>
@@ -222,14 +210,9 @@
     input_snack3.addEventListener("input", debounce((e) => {calculate_total();}, 300));
 
     function calculate_total() {
-        var total     = document.getElementById("total");
-        var breakfast = document.getElementById("breakfast");
-        var snack1    = document.getElementById("snack1");
-        var lunch     = document.getElementById("lunch");
-        var snack2    = document.getElementById("snack2");
-        var dinner    = document.getElementById("dinner");
-        var snack3    = document.getElementById("snack3");
-        document.getElementById("total").textContent  = breakfast+snack1+lunch+snack2+dinner+snack3;
+        const ids = ["breakfast", "snack1", "lunch", "snack2", "dinner", "snack3"];
+        const sum = ids.reduce((acc, id) => acc + (Number(document.getElementById(id).value) || 0), 0);
+        document.getElementById("total").value = sum;
     }
 
     function round(num, digits) {
@@ -278,6 +261,11 @@
     }
     .noline {
         border: none;
+    }
+    .sticky-col tr > :first-child {
+        position: sticky;
+        left: 0;
+        z-index: 1;
     }
 </style>
 </body>
